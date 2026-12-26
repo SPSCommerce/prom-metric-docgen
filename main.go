@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/supplypike/prom-metric-docgen/metrics"
+	"github.com/SPSCommerce/prom-metric-docgen/metrics"
 )
 
 func filterMetric(m metrics.Metric) bool {

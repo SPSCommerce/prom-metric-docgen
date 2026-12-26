@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/supplypike/prom-metric-docgen/metrics"
+	"github.com/SPSCommerce/prom-metric-docgen/metrics"
 )
 
 func TestDecode(t *testing.T) {
