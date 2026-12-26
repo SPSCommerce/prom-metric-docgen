@@ -1,4 +1,4 @@
-module github.com/supplypike/prom-metric-docgen
+module github.com/SPSCommerce/prom-metric-docgen
 
 go 1.17
 
